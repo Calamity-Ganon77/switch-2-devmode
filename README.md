@@ -10,4 +10,4 @@
 
 ---
 
-*This tool will be released later today.*
+*This tool will be released later this week.*
